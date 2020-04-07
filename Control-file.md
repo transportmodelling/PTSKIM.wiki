@@ -12,6 +12,10 @@ The control file is passed as a command line argument to the PTSKIM program.
 | OFFSET           	| Node number offset in transit lines input file                           	|
 | LINES            	| Transit lines input file                                                 	|
 | LOS              	| Non-transit level of service input file                                  	|
-| TRIPS<userclass> 	| Trips input file for userclass <userclass>                               	|
-| SKIM<userclass>  	| Skim output file for userclass <userclass>                               	|
+| TRIPS1    	        | Trips input file for userclass 1                               	        |
+| TRIPS2                | Trips input file for userclass 2                                              |
+| ...                   | ...                                                                           |
+| SKIM1  	        | Skim output file for userclass 1                               	        |
+| SKIM2                 | Skim output file for userclass 2                                              |
+| ...                   | ...                                                                           |
 | LOADS            	| Loaded transit network output file                                       	|
