@@ -8,7 +8,7 @@ The control file is passed as a command line argument to the PTSKIM program.
 | VOT              	| List of [Value of Times](https://en.wikipedia.org/wiki/Value_of_time) per userclass (comma separated)|
 | TOD              	| Time of Day                                                              	|
 | LOAD             	| 0/1 flag that indicates whether or not trip matrices will be assigned 	|
-| SKIM             	| List of skim variables (comma separated)                                 	|
+| SKIM             	| List of [skim variables](https://github.com/transportmodelling/PTSKIM/wiki/Skim-Variables) (comma separated)|
 | OFFSET           	| Node number offset in transit lines input file                           	|
 | LINES            	| Transit lines input file                                                 	|
 | LOS              	| Non-transit level of service input file                                  	|
