@@ -5,7 +5,7 @@ The control file is passed as a command line argument to the PTSKIM program.
 | NZONES           	| Number of zones                                                          	|
 | NNODES           	| Number of nodes                                                          	|
 | NCLASS           	| Number of userclasses                                                    	|
-| VOT              	| List of Value of Times per userclass (comma separated)                   	|
+| VOT              	| List of [Value of Times](https://en.wikipedia.org/wiki/Value_of_time) per userclass (comma separated)|
 | TOD              	| Time of Day                                                              	|
 | LOAD             	| 0/1 flag that indicates whether or not trip matrices will be assigned 	|
 | SKIM             	| List of skim variables (comma separated)                                 	|
