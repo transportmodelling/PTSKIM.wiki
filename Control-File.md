@@ -2,6 +2,7 @@ The control file is passed as a command line argument to the PTSKIM program.
 
 | Control file key 	| Description                                                              	|
 |:-----------------	|:-------------------------------------------------------------------------	|
+| NTHREADS              | Number of threads                                                             |
 | NZONES           	| Number of zones                                                          	|
 | NNODES           	| Number of nodes                                                          	|
 | NCLASS           	| Number of userclasses                                                    	|
