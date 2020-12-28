@@ -1,4 +1,4 @@
-The control file is passed as a command line argument to the PTSKIM program. 
+The control file contains the settings to be used by the PTSKIM application and is passed as a command line argument to the PTSKIM program. Settings are provided as key-value pairs, using a colon to separate the key and value.
 
 | Control file key 	| Default | Description                                                              	|
 |:-----------------	|:------- |:--------------------------------------------------------------------	|
