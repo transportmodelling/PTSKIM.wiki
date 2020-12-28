@@ -2,12 +2,13 @@ The control file is passed as a command line argument to the PTSKIM program.
 
 | Control file key 	| Default | Description                                                              	|
 |:-----------------	|:------- |:--------------------------------------------------------------------	|
-| NTHREADS              | 0       | Number of threads. Zero or less indicates the number of processors that should remain unused.|
+| NTHREADS              | 0       | Number of threads. Zero or less indicates the number of processors that should remain unused|
 | NZONES           	|         | Number of zones                                                          	|
 | NNODES           	|         | Number of nodes                                                          	|
 | NCLASS           	|         |Number of userclasses                                                    	|
 | VOT              	|         |List of [Value of Times](https://en.wikipedia.org/wiki/Value_of_time) per userclass (comma separated)|
 | TOD              	|         |Time of Day                                                              	|
+| PENALTY               | 0       | Generic boarding penalty per userclass (comma separated), that is added to the line specific boarding penalties| 
 | ACCDST                | Infinity|Maximum access distance                                                      |
 | TRFDST                | Infinity| Maximum transfer distance                                                   |
 | EGRDST                | Infinity| Maximum egress distance                                                     |
