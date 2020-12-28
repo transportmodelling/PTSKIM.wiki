@@ -1,31 +1,31 @@
 The control file is passed as a command line argument to the PTSKIM program. 
 
-| Control file key 	| Description                                                              	|
-|:-----------------	|:-------------------------------------------------------------------------	|
-| NTHREADS              | Number of threads                                                             |
-| NZONES           	| Number of zones                                                          	|
-| NNODES           	| Number of nodes                                                          	|
-| NCLASS           	| Number of userclasses                                                    	|
-| VOT              	| List of [Value of Times](https://en.wikipedia.org/wiki/Value_of_time) per userclass (comma separated)|
-| TOD              	| Time of Day                                                              	|
-| ACCDST                | Maximum access distance                                                       |
-| TRFDST                | Maximum transfer distance                                                     |
-| EGRDST                | Maximum egress distance                                                       |
-| AECROW                | 0/1 flag that indicates whether or not 'as the crow flies' distances are used to calculate the distance between a zone and a transit node|
-| TRFCROW               | 0/1 flag that indicates whether or not 'as the crow flies' distances are used to calculate the distance between transit nodes|
-| DETOUR                | Detour factor applied to 'as the crow flies' distances                        |
-| SPEED                 | Speed used to calculate the time corresponding to 'as the crow flies' based distances| 
-| LOAD             	| 0/1 flag that indicates whether or not trip matrices will be assigned 	|
-| SKIM             	| List of [skim variables](https://github.com/transportmodelling/PTSKIM/wiki/Skim-Variables) (comma separated)|
-| OFFSET           	| Node number offset in transit lines input file                           	|
-| NODES                 | File containing node coordinates                                              |
-| LINES            	| Transit lines input file                                                 	|
-| LOS              	| Non-transit level of service input file                                  	|
-| TRIPS1    	        | Trips input file for userclass 1                               	        |
-| TRIPS2                | Trips input file for userclass 2                                              |
-| ...                   | ...                                                                           |
-| SKIM1  	        | Skim output file for userclass 1                               	        |
-| SKIM2                 | Skim output file for userclass 2                                              |
-| ...                   | ...                                                                           |
-| LOADS            	| Loaded transit network output file                                       	|
-| LOG                   | Log file name                                                                 |
+| Control file key 	| Default | Description                                                              	|
+|:-----------------	|:------- |:--------------------------------------------------------------------	|
+| NTHREADS              | 0       | Number of threads. Zero or less indicates the number of processors that should remain unused.|
+| NZONES           	|         | Number of zones                                                          	|
+| NNODES           	|         | Number of nodes                                                          	|
+| NCLASS           	|         |Number of userclasses                                                    	|
+| VOT              	|         |List of [Value of Times](https://en.wikipedia.org/wiki/Value_of_time) per userclass (comma separated)|
+| TOD              	|         |Time of Day                                                              	|
+| ACCDST                | Infinity|Maximum access distance                                                      |
+| TRFDST                | Infinity| Maximum transfer distance                                                   |
+| EGRDST                | Infinity| Maximum egress distance                                                     |
+| AECROW                | 0       | 0/1 flag that indicates whether or not 'as the crow flies' distances are used to calculate the distance between a zone and a transit node|
+| TRFCROW               | 0       | 0/1 flag that indicates whether or not 'as the crow flies' distances are used to calculate the distance between transit nodes|
+| DETOUR                | 1.0     | Detour factor applied to 'as the crow flies' distances                      |
+| SPEED                 |         | Speed used to calculate the time corresponding to 'as the crow flies' based distances| 
+| LOAD             	| 0       | 0/1 flag that indicates whether or not trip matrices will be assigned 	|
+| SKIM             	|         | List of [skim variables](https://github.com/transportmodelling/PTSKIM/wiki/Skim-Variables) (comma separated)|
+| OFFSET           	| 0       | Node number offset in transit lines input file                           	|
+| NODES                 |         | File containing node coordinates                                            |
+| LINES            	|         | Transit lines input file                                                 	|
+| LOS              	|         | Non-transit level of service input file                                  	|
+| TRIPS1    	        |         | Trips input file for userclass 1                               	        |
+| TRIPS2                |         | Trips input file for userclass 2                                            |
+| ...                   |         | ...                                                                         |
+| SKIM1  	        |         | Skim output file for userclass 1                               	        |
+| SKIM2                 |         | Skim output file for userclass 2                                            |
+| ...                   |         | ...                                                                         |
+| LOADS            	|         | Loaded transit network output file                                       	|
+| LOG                   |         | Log file name                                                               |
