@@ -28,3 +28,4 @@ The control file is passed as a command line argument to the PTSKIM program.
 | SKIM2                 | Skim output file for userclass 2                                              |
 | ...                   | ...                                                                           |
 | LOADS            	| Loaded transit network output file                                       	|
+| LOG                   | Log file name                                                                 |
