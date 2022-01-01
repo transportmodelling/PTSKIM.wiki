@@ -120,7 +120,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>STOPS</td>
     <td></td>
-    <td>Stops (input) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Stops-Table">Stops (input) table</a></td>
    </tr>
    <tr>
     <td>SEGMENTS</td>
