@@ -125,7 +125,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>SEGMENTS</td>
     <td></td>
-    <td>Segments (input) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Segments-Table">Segments (input) table</a></td>
    </tr>
    <tr>
     <td>LOS</td>
