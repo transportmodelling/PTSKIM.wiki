@@ -115,7 +115,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>LINES</td>
     <td></td>
-    <td>Lines (input) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Lines-Table">Lines (input) table</a></td>
    </tr>
    <tr>
     <td>STOPS</td>
