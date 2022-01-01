@@ -93,6 +93,15 @@ The control file contains the settings to be used by the PTSKIM application and 
     <td>Number of network loading iterations (0 if no trip matrices will be assigned)</td>
    </tr>
    <tr>
+    <td>CROWD</td>
+    <td>0,..,0</td>
+    <td>List of crowding model per userclass (comma separated):<br>
+        0 = No crowding modelling <br>
+        1 = Crowding modelling according to Wardman and Whelan, for commuting trips<br>
+        2 = Crowding modelling according to Wardman and Whelan, for other trips
+    </td>
+   </tr>
+   <tr>
     <td>TRNSP</td>
     <td>0</td>
     <td>0/1 flag to indicate whether or not the transposed skim matrices should be saved to file</td>
