@@ -90,7 +90,11 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>LOAD</td>
     <td>0</td>
-    <td>Number of network loading iterations (0 if no trip matrices will be assigned)</td>
+    <td>Number of network loading iterations<br>
+        0 = No assignment (only skimming)<br>
+        1 = Assignment without capacity constraints or crowding modelling<br>
+        >1 = Assignment with capacity constraints or crowding modelling
+   </td>
    </tr>
    <tr>
     <td>CROWD</td>
