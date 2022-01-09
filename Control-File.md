@@ -178,7 +178,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>BOARDS</td>
     <td></td>
-    <td>Boardings and alightings (output) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Boardings-and-Alightings-Table">Boardings and alightings (output) table</a></td>
    </tr>
    <tr>
     <td>VOLUMES</td>
