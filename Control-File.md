@@ -183,7 +183,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>VOLUMES</td>
     <td></td>
-    <td>Volumes (output) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Volumes-Table">Volumes (output) table</a></td>
    </tr>
    <tr>
     <td>LOG</td>
