@@ -14,7 +14,7 @@ The zones table must contain the following fields:
  <tbody>
    <tr>
     <td>NODE</td>
-    <td>The zone number
+    <td>The zone number. Zone numbers must increase sequentially, starting from 1.
    </td>
    <tr>
     <td>XCOORD</td>
