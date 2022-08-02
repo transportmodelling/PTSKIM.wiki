@@ -128,7 +128,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>NODES</td>
     <td></td>
-    <td>Stop coordinates (input) table</td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Nodes-Table">Stop coordinates (input) table</a></td>
    </tr>
    <tr>
     <td>LINES</td>
