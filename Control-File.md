@@ -20,12 +20,12 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>NZONES</td>
     <td></td>
-    <td>Number of zones</td>
+    <td>Number of zones (only used when ZONES is empty)</td>
    </tr>
    <tr>
     <td>NNODES</td>
     <td></td>
-    <td>Number of nodes</td>
+    <td>Number of nodes (only used when NODES is empty)</td>
    </tr>
    <tr>
     <td>NCLASS</td>
@@ -123,7 +123,12 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>NODES</td>
     <td></td>
-    <td>Nodes (input) table</td>
+    <td>Stop coordinates (input) table</td>
+   </tr>
+   <tr>
+    <td>ZONES</td>
+    <td></td>
+    <td>Zone coordinates (input) table</td>
    </tr>
    <tr>
     <td>LINES</td>
