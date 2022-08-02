@@ -1,4 +1,4 @@
-The (optional) zones table provides the zone coordinates. When the zones table is specified, it also determines the number of zones. When it is missing the number of zones is specified by the NZONES-setting.
+The (optional) zones table provides the zone coordinates. When the zones table is specified, it also determines the number of zones. When it is missing the number of zones is specified by the <a href="https://github.com/transportmodelling/PTSKIM/wiki/Control-File">NZONES-setting</a>.
  
 The zones table must contain the following fields:
 
@@ -14,13 +14,16 @@ The zones table must contain the following fields:
  <tbody>
    <tr>
     <td>NODE</td>
-    <td>The zone number</td>
+    <td>The zone number
+   </td>
    <tr>
     <td>XCOORD</td>
-    <td>The X-coordinate of the zone</td>
+    <td>The X-coordinate of the zone
+   </td>
    <tr>
     <td>YCOORD</td>
-    <td>The Y-coordinate of the zone</td>
+    <td>The Y-coordinate of the zone
+   </td>
  </tbody>
 </table> 
  
