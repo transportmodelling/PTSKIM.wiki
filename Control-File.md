@@ -121,14 +121,14 @@ The control file contains the settings to be used by the PTSKIM application and 
     <td>Node number offset in transit lines input file</td>
    </tr>
    <tr>
+    <td>ZONES</td>
+    <td></td>
+    <td><a href="https://github.com/transportmodelling/PTSKIM/wiki/Zones-Table">Zone coordinates (input) table</a></td>
+   </tr>
+   <tr>
     <td>NODES</td>
     <td></td>
     <td>Stop coordinates (input) table</td>
-   </tr>
-   <tr>
-    <td>ZONES</td>
-    <td></td>
-    <td>Zone coordinates (input) table</td>
    </tr>
    <tr>
     <td>LINES</td>
