@@ -14,7 +14,7 @@ The nodes table must contain the following fields:
  <tbody>
    <tr>
     <td>NODE</td>
-    <td>The node number
+    <td>The node number. Node numbers must increase sequentially, starting from the number of zones plus 1.
    </td>
    <tr>
     <td>XCOORD</td>
