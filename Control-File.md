@@ -118,7 +118,7 @@ The control file contains the settings to be used by the PTSKIM application and 
    <tr>
     <td>OFFSET</td>
     <td>0</td>
-    <td>Node number offset in transit lines input file</td>
+    <td>Node number offset in the transit network</td>
    </tr>
    <tr>
     <td>ZONES</td>
