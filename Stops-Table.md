@@ -27,7 +27,7 @@ The stops table may contain the following fields (when a field is missing, its d
     <td></td>
    <tr>
     <td>NODE</td>
-    <td>Node number of the line stop</td>
+    <td>Node number of the line stop<sup>*</sup></td>
     <td>&#10004;</td>
     <td></td>
    <tr>
@@ -37,3 +37,5 @@ The stops table may contain the following fields (when a field is missing, its d
     <td>0</td>
  </tbody>
 </table> 
+
+<sup>*</sup> An offset (specified by the <a href="https://github.com/transportmodelling/PTSKIM/wiki/Control-File">OFFSET-setting</a>) is subtracted from the node numbers read from file. In this way, it is possible to use the same transit network with different numbers of zones.
