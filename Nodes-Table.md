@@ -14,7 +14,7 @@ The nodes table must contain the following fields:
  <tbody>
    <tr>
     <td>NODE</td>
-    <td>The node number. Node numbers must increase sequentially, starting from the number of zones plus 1.
+    <td>The node number<sup>*</sup>. Node numbers must increase sequentially, starting from the number of zones plus 1.
    </td>
    <tr>
     <td>XCOORD</td>
@@ -26,3 +26,5 @@ The nodes table must contain the following fields:
    </td>
  </tbody>
 </table>
+
+<sup>*</sup> An offset (specified by the <a href="https://github.com/transportmodelling/PTSKIM/wiki/Control-File">OFFSET-setting</a>) is subtracted from the node numbers read from file. In this way, it is possible to use the same transit network with different numbers of zones.
